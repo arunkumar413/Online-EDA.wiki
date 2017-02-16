@@ -4,6 +4,6 @@ This is an online tool to create schematic diagrams. The electronic parts and co
 
 Here is the anatomy of the electronic part.
 
-![](https://drive.google.com/file/d/0B452RIRbUScSRGNfempDcGs1S1U/view?usp=sharing)
+![part](http://oi63.tinypic.com/2m4t4cy.jpg)
 
 
