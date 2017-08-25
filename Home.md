@@ -8,4 +8,6 @@ Here is the anatomy of the electronic part.All parts a grouped by default using 
 
 Once the part is added on to the DOM, the part is uniquely identified by an ID. The IDs of the parts are appened using the snap svg library. A javascript variable keeps track of the number of components added on to the DOM. After the Ids are appended the part looks as shows in the below image.
 
+![part anatomy](https://preview.ibb.co/iX1wP5/Screenshot.png)
+
 ![part](http://oi67.tinypic.com/2r25apy.jpg)
